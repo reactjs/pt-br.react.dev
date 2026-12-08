@@ -4,94 +4,94 @@ title: exhaustive-deps
 
 <Intro>
 
-Validates that dependency arrays for React hooks contain all necessary dependencies.
+Valida que os arrays de dependências dos hooks do React contêm todas as dependências necessárias.
 
 </Intro>
 
-## Rule Details {/*rule-details*/}
+## Detalhes da Regra {/*rule-details*/}
 
-React hooks like `useEffect`, `useMemo`, and `useCallback` accept dependency arrays. When a value referenced inside these hooks isn't included in the dependency array, React won't re-run the effect or recalculate the value when that dependency changes. This causes stale closures where the hook uses outdated values.
+Hooks do React como `useEffect`, `useMemo` e `useCallback` aceitam arrays de dependências. Quando um valor usado dentro desses hooks não está no array de dependências, o React não executa o efeito de novo nem recalcula o valor quando essa dependência muda. Isso causa closures obsoletas, em que o hook usa valores desatualizados.
 
-## Common Violations {/*common-violations*/}
+## Violações Comuns {/*common-violations*/}
 
-This error often happens when you try to "trick" React about dependencies to control when an effect runs. Effects should synchronize your component with external systems. The dependency array tells React which values the effect uses, so React knows when to re-synchronize.
+Este erro costuma acontecer quando você tenta "enganar" o React sobre as dependências para controlar quando um efeito é executado. Efeitos devem sincronizar seu componente com sistemas externos. O array de dependências diz ao React quais valores o efeito usa, para que o React saiba quando sincronizar de novo.
 
-If you find yourself fighting with the linter, you likely need to restructure your code. See [Removing Effect Dependencies](/learn/removing-effect-dependencies) to learn how.
+Se você estiver brigando com o linter, provavelmente precisa reestruturar seu código. Veja [Removendo Dependências de Effects](/learn/removing-effect-dependencies) para saber como.
 
-### Invalid {/*invalid*/}
+### Inválido {/*invalid*/}
 
-Examples of incorrect code for this rule:
+Exemplos de código incorreto para esta regra:
 
 ```js
-// ❌ Missing dependency
+// ❌ Dependência faltando
 useEffect(() => {
   console.log(count);
-}, []); // Missing 'count'
+}, []); // Falta 'count'
 
-// ❌ Missing prop
+// ❌ Prop faltando
 useEffect(() => {
   fetchUser(userId);
-}, []); // Missing 'userId'
+}, []); // Falta 'userId'
 
-// ❌ Incomplete dependencies
+// ❌ Dependências incompletas
 useMemo(() => {
   return items.sort(sortOrder);
-}, [items]); // Missing 'sortOrder'
+}, [items]); // Falta 'sortOrder'
 ```
 
-### Valid {/*valid*/}
+### Válido {/*valid*/}
 
-Examples of correct code for this rule:
+Exemplos de código correto para esta regra:
 
 ```js
-// ✅ All dependencies included
+// ✅ Todas as dependências incluídas
 useEffect(() => {
   console.log(count);
 }, [count]);
 
-// ✅ All dependencies included
+// ✅ Todas as dependências incluídas
 useEffect(() => {
   fetchUser(userId);
 }, [userId]);
 ```
 
-## Troubleshooting {/*troubleshooting*/}
+## Solução de Problemas {/*troubleshooting*/}
 
-### Adding a function dependency causes infinite loops {/*function-dependency-loops*/}
+### Adicionar uma função como dependência causa loops infinitos {/*function-dependency-loops*/}
 
-You have an effect, but you're creating a new function on every render:
+Você tem um efeito, mas está criando uma nova função a cada renderização:
 
 ```js
-// ❌ Causes infinite loop
+// ❌ Causa loop infinito
 const logItems = () => {
   console.log(items);
 };
 
 useEffect(() => {
   logItems();
-}, [logItems]); // Infinite loop!
+}, [logItems]); // Loop infinito!
 ```
 
-In most cases, you don't need the effect. Call the function where the action happens instead:
+Na maioria dos casos, você não precisa do efeito. Em vez disso, chame a função onde a ação acontece:
 
 ```js
-// ✅ Call it from the event handler
+// ✅ Chame a partir do manipulador de eventos
 const logItems = () => {
   console.log(items);
 };
 
 return <button onClick={logItems}>Log</button>;
 
-// ✅ Or derive during render if there's no side effect
+// ✅ Ou derive durante a renderização se não houver efeito colateral
 items.forEach(item => {
   console.log(item);
 });
 ```
 
-If you genuinely need the effect (for example, to subscribe to something external), make the dependency stable:
+Se você realmente precisa do efeito (por exemplo, para se inscrever em algo externo), torne a dependência estável:
 
 ```js
-// ✅ useCallback keeps the function reference stable
+// ✅ useCallback mantém a referência da função estável
 const logItems = useCallback(() => {
   console.log(items);
 }, [items]);
@@ -100,32 +100,32 @@ useEffect(() => {
   logItems();
 }, [logItems]);
 
-// ✅ Or move the logic straight into the effect
+// ✅ Ou mova a lógica direto para dentro do efeito
 useEffect(() => {
   console.log(items);
 }, [items]);
 ```
 
-### Running an effect only once {/*effect-on-mount*/}
+### Executar um efeito só uma vez {/*effect-on-mount*/}
 
-You want to run an effect once on mount, but the linter complains about missing dependencies:
+Você quer executar um efeito uma única vez na montagem, mas o linter reclama de dependências faltando:
 
 ```js
-// ❌ Missing dependency
+// ❌ Dependência faltando
 useEffect(() => {
   sendAnalytics(userId);
-}, []); // Missing 'userId'
+}, []); // Falta 'userId'
 ```
 
-Either include the dependency (recommended) or use a ref if you truly need to run once:
+Inclua a dependência (recomendado) ou use uma ref se você realmente precisar executar só uma vez:
 
 ```js
-// ✅ Include dependency
+// ✅ Inclua a dependência
 useEffect(() => {
   sendAnalytics(userId);
 }, [userId]);
 
-// ✅ Or use a ref guard inside an effect
+// ✅ Ou use uma ref como proteção dentro do efeito
 const sent = useRef(false);
 
 useEffect(() => {
@@ -138,9 +138,9 @@ useEffect(() => {
 }, [userId]);
 ```
 
-## Options {/*options*/}
+## Opções {/*options*/}
 
-You can configure custom effect hooks using shared ESLint settings (available in `eslint-plugin-react-hooks` 6.1.1 and later):
+Você pode configurar hooks de efeito personalizados usando as configurações compartilhadas do ESLint (disponível no `eslint-plugin-react-hooks` 6.1.1 e posteriores):
 
 ```js
 {
@@ -152,9 +152,9 @@ You can configure custom effect hooks using shared ESLint settings (available in
 }
 ```
 
-- `additionalEffectHooks`: Regex pattern matching custom hooks that should be checked for exhaustive dependencies. This configuration is shared across all `react-hooks` rules.
+- `additionalEffectHooks`: padrão regex que identifica hooks personalizados que devem ter suas dependências verificadas. Essa configuração é compartilhada por todas as regras do `react-hooks`.
 
-For backward compatibility, this rule also accepts a rule-level option:
+Por compatibilidade com versões anteriores, esta regra também aceita uma opção no nível da regra:
 
 ```js
 {
@@ -166,4 +166,4 @@ For backward compatibility, this rule also accepts a rule-level option:
 }
 ```
 
-- `additionalHooks`: Regex for hooks that should be checked for exhaustive dependencies. **Note:** If this rule-level option is specified, it takes precedence over the shared `settings` configuration.
+- `additionalHooks`: regex para hooks que devem ter suas dependências verificadas. **Observação:** se esta opção no nível da regra for especificada, ela tem precedência sobre a configuração compartilhada em `settings`.
