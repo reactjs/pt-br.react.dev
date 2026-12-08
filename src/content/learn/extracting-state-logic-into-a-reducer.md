@@ -13,7 +13,7 @@ Componentes com muitas atualizações de estado espalhadas por vários manipulad
 - O que é uma função reducer
 - Como refatorar `useState` para `useReducer`
 - Quando usar um reducer
-- Como escrever um bem
+- Como escrever um bom reducer
 
 </YouWillLearn>
 
