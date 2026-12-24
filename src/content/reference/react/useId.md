@@ -309,12 +309,12 @@ input { margin: 5px; }
 
 ---
 
-### Using the same ID prefix on the client and the server {/*using-the-same-id-prefix-on-the-client-and-the-server*/}
+### Usando o mesmo prefixo de ID no cliente e no servidor {/*using-the-same-id-prefix-on-the-client-and-the-server*/}
 
-If you [render multiple independent React apps on the same page](#specifying-a-shared-prefix-for-all-generated-ids), and some of these apps are server-rendered, make sure that the `identifierPrefix` you pass to the [`hydrateRoot`](/reference/react-dom/client/hydrateRoot) call on the client side is the same as the `identifierPrefix` you pass to the [server APIs](/reference/react-dom/server) such as [`renderToPipeableStream`.](/reference/react-dom/server/renderToPipeableStream)
+Se você [renderizar várias aplicações React independentes na mesma página](#specifying-a-shared-prefix-for-all-generated-ids) e algumas delas forem renderizadas no servidor, certifique-se de que o `identifierPrefix` que você passa para a chamada de [`hydrateRoot`](/reference/react-dom/client/hydrateRoot) no lado do cliente seja o mesmo `identifierPrefix` que você passa para as [APIs de servidor](/reference/react-dom/server), como [`renderToPipeableStream`.](/reference/react-dom/server/renderToPipeableStream)
 
 ```js
-// Server
+// Servidor
 import { renderToPipeableStream } from 'react-dom/server';
 
 const { pipe } = renderToPipeableStream(
@@ -324,7 +324,7 @@ const { pipe } = renderToPipeableStream(
 ```
 
 ```js
-// Client
+// Cliente
 import { hydrateRoot } from 'react-dom/client';
 
 const domNode = document.getElementById('root');
@@ -335,4 +335,4 @@ const root = hydrateRoot(
 );
 ```
 
-You do not need to pass `identifierPrefix` if you only have one React app on the page.
+Você não precisa passar `identifierPrefix` se tiver apenas uma aplicação React na página.
