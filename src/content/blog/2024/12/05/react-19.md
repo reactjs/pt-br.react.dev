@@ -182,7 +182,7 @@ const [error, submitAction, isPending] = useActionState(
 
 `React.useActionState` se chamava `ReactDOM.useFormState` nas versões Canary, mas nós o renomeamos e descontinuamos `useFormState`.
 
-Veja [#28491](https://github.com/facebook/react/pull/28491) para mais informações.
+Veja [#28491](https://github.com/react/react/pull/28491) para mais informações.
 
 </Note>
 
@@ -213,7 +213,7 @@ function DesignButton() {
 }
 ```
 
-`useFormStatus` lê o status do `<form>` pai como se o formulário fosse um provider de Context.
+`useFormStatus` lê o status do `<form>` pai como se o formulário fosse um provedor de contexto.
 
 Para mais informações, veja a documentação do `react-dom` para [`useFormStatus`](/reference/react-dom/hooks/useFormStatus).
 
@@ -389,7 +389,7 @@ Para mais informações, veja a documentação de [Diretivas](/reference/rsc/dir
 
 Server Actions podem ser criadas em Server Components e passadas como props para Client Components, ou podem ser importadas e usadas em Client Components.
 
-Para mais informações, veja a documentação de [React Server Actions](/reference/rsc/server-actions).
+Para mais informações, veja a documentação de [React Server Actions](/reference/rsc/server-functions).
 
 ## Melhorias no React 19 {/*improvements-in-react-19*/}
 
@@ -484,9 +484,9 @@ https://react.dev/link/hydration-mismatch {'\n'}
 
 </ConsoleBlockMulti>
 
-### `<Context>` como provider {/*context-as-a-provider*/}
+### `<Context>` como provedor {/*context-as-a-provider*/}
 
-No React 19, você pode renderizar `<Context>` como provider em vez de `<Context.Provider>`:
+No React 19, você pode renderizar `<Context>` como provedor em vez de `<Context.Provider>`:
 
 
 ```js {5,7}
@@ -501,7 +501,7 @@ function App({children}) {
 }
 ```
 
-Novos providers de Context podem usar `<Context>`, e vamos publicar um codemod para converter os providers existentes. Em versões futuras, vamos descontinuar o `<Context.Provider>`.
+Novos provedores de contexto podem usar `<Context>`, e vamos publicar um codemod para converter os provedores existentes. Em versões futuras, vamos descontinuar o `<Context.Provider>`.
 
 ### Funções de limpeza para refs {/*cleanup-functions-for-refs*/}
 
