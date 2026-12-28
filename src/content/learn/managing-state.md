@@ -234,7 +234,7 @@ Leia **[Escolhendo a estrutura do estado](/learn/choosing-the-state-structure)**
 
 Às vezes, você quer que o estado de dois componentes mude sempre em conjunto. Para fazer isso, remova o estado de ambos, mova-o para seu parente comum mais próximo e depois passe-o para eles por meio de props. Isto é conhecido como "levantar o estado" e é uma das coisas mais comuns que você fará escrevendo código React.
 
-Neste exemplo, apenas um painel deve estar ativo de cada vez. Para conseguir isto, em vez de manter o estado ativo dentro de cada painel individual, o componente parente possui o estado e especifica os adereços para seus filhos.
+Neste exemplo, apenas um painel deve estar ativo de cada vez. Para conseguir isto, em vez de manter o estado ativo dentro de cada painel individual, o componente parente possui o estado e especifica as props para seus filhos.
 
 <Sandpack>
 

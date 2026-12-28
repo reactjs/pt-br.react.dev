@@ -753,7 +753,7 @@ Em desenvolvimento, `logVisit` será chamado duas vezes para cada URL, então vo
 
 **Em produção, não haverá logs de visita duplicados.**
 
-Para depurar os eventos de análise que você está enviando, você pode implantar seu aplicativo em um ambiente de staging (que é executado em modo de produção) ou optar temporariamente por [Strict Mode](/reference/react/StrictMode) e suas verificações de remontagem apenas em desenvolvimento. Você também pode enviar análises dos manipuladores de eventos de mudança de rota em vez de Effects. Para análises mais precisas, [observadores de interseção](https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API) podem ajudar a rastrear quais componentes estão na viewport e por quanto tempo permanecem visíveis.
+Para depurar os eventos de análise que você está enviando, você pode implantar seu aplicativo em um ambiente de staging (que é executado em modo de produção) ou optar temporariamente por sair do [Strict Mode](/reference/react/StrictMode) e suas verificações de remontagem apenas em desenvolvimento. Você também pode enviar análises dos manipuladores de eventos de mudança de rota em vez de Effects. Para análises mais precisas, [observadores de interseção](https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API) podem ajudar a rastrear quais componentes estão na viewport e por quanto tempo permanecem visíveis.
 
 ### Não é um Effect: Inicializando a aplicação {/*not-an-effect-initializing-the-application*/}
 

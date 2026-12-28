@@ -972,7 +972,7 @@ export const recipes = [{
 
 </Sandpack>
 
-Cada uma das `recipes` já inclui um campo `id`, então é isso que o loop externo usa como sua `key`. Não ha ID que você possa usar para iterar sobre os ingredientes. Entretanto, podemos assumir que o mesmo ingrediente são será listado duas vezes na mesma receita, então seu nome pode servir como uma `key`. Alternativamente, você pode mudar a estrutura dos dados para adicionar IDs, ou usar o índice como uma `key` (com a exceção de que você não pode seguramente reordenar ingredientes).
+Cada uma das `recipes` já inclui um campo `id`, então é isso que o loop externo usa como sua `key`. Não há ID que você possa usar para iterar sobre os ingredientes. Entretanto, podemos assumir que o mesmo ingrediente não será listado duas vezes na mesma receita, então seu nome pode servir como uma `key`. Alternativamente, você pode mudar a estrutura dos dados para adicionar IDs, ou usar o índice como uma `key` (com a exceção de que você não pode seguramente reordenar ingredientes).
 
 </Solution>
 
