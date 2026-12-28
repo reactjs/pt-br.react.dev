@@ -275,7 +275,7 @@ Se você tiver problemas, não deixe com que isso lhe pare! Ao invés disso cont
 
 ## Visão geral {/*overview*/}
 
-Agora que você está preparado, vamos ter uma visão geral to React!
+Agora que você está preparado, vamos ter uma visão geral do React!
 
 ### Inspecionando o código inicial {/*inspecting-the-starter-code*/}
 
@@ -1162,11 +1162,11 @@ A seguir, você precisará passar aquele `i` a `handleClick`. Você pode tentar 
 <Square value={squares[0]} onSquareClick={handleClick(0)} />
 ```
 
-Aqui está o razão pela qual isso não funciona. A chamada `handleClick(0)` será parte da renderização do componente do tabuleiro. Como `handleClick(0)` altera o *state* do componente do tabuleiro ao chamar `setSquares`, seu componente de tabuleiro todo será rerrenderizado novamente. Mas isso executa `handleClick(0)` de novo, levando a um um loop infinito:
+Aqui está a razão pela qual isso não funciona. A chamada `handleClick(0)` será parte da renderização do componente do tabuleiro. Como `handleClick(0)` altera o *state* do componente do tabuleiro ao chamar `setSquares`, seu componente de tabuleiro todo será rerrenderizado novamente. Mas isso executa `handleClick(0)` de novo, levando a um loop infinito:
 
 <ConsoleBlock level="error">
 
-Muitas rerrenderizações. O React limita o número de renderizações para previnir um loop infinito.
+Muitas rerrenderizações. O React limita o número de renderizações para prevenir um loop infinito.
 
 </ConsoleBlock>
 

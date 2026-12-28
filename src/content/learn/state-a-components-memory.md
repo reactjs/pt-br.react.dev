@@ -331,7 +331,7 @@ button {
 
 </Sandpack>
 
-### Conheça seu primero Hook {/*meet-your-first-hook*/}
+### Conheça seu primeiro Hook {/*meet-your-first-hook*/}
 
 No React, `useState`, assim como qualquer outra função iniciada com "`use`", é denominada de Hook.
 
@@ -902,7 +902,7 @@ E se você quisesse que ambas as galerias mantivessem seus states sincronizados?
 * Use uma variável de state quando um componente precisa "lembrar" de alguma informação entre renderizações.
 * Variáveis de state são declaradas chamando o Hook `useState`.
 * Hooks são funções especiais que começam com `use`. Eles permitem que você "se conecte" a recursos do React como o state.
-* Hooks podem lembrá-lo de importações: eles precisam se chamados incondicionalmente. Chamar Hooks, incluindo `useState`, só é válido no nível do topo de um componente ou em outro Hook.
+* Hooks podem lembrá-lo de importações: eles precisam ser chamados incondicionalmente. Chamar Hooks, incluindo `useState`, só é válido no nível do topo de um componente ou em outro Hook.
 * O Hook `useState` retorna um par de valores: o state atual e a função para atualizá-lo.
 * Você pode ter mais de uma variável de state. Internamente, o React as combina por sua ordem.
 * State é privado ao componente. Se você o renderizar em dois lugares, cada cópia recebe seu próprio state.
@@ -1483,7 +1483,7 @@ export default function FeedbackForm() {
 
 <Solution>
 
-Aqui está uma verão consertada que usa uma variável normal `name` declarada na função que a necessita:
+Aqui está uma versão consertada que usa uma variável normal `name` declarada na função que a necessita:
 
 <Sandpack>
 

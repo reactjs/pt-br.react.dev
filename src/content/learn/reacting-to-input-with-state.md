@@ -158,7 +158,7 @@ Primeiro, você precisa visualizar todos os diferentes "estados" da UI que o usu
 * **Empty (vazio)**: O formulário tem um botão "Enviar" desativado.
 * **Typing (digitando)**: O formulário tem um botão "Enviar" ativado.
 * **Submit (enviar)**: O formulário está completamente desativado. O loader é exibido.
-* **Sucess (successo)**: A mensagem "Obrigado" é exibida em vez de um formulário.
+* **Success (sucesso)**: A mensagem "Obrigado" é exibida em vez de um formulário.
 * **Error (erro)**: Igual ao `state` de "digitando", mas com uma mensagem de erro extra.
 
 Assim como um designer, você desejará "simular" ou criar "mocks" para os diferentes estados antes de adicionar a lógica. Por exemplo, aqui está uma simulação para apenas a parte visual do formulário. Essa simulação é controlada por uma propriedade chamada `status` com um valor padrão de `'empty'`:

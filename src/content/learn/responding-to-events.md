@@ -62,7 +62,7 @@ button { margin-right: 10px; }
 
 </Sandpack>
 
-Você definiu a função `handleClick` e depois [a passou como prop](/learn/passing-props-to-a-component) para o elmento `<button>`. O `handleClick` é um **manipulador de eventos.** As funções de manipulador de eventos geralmente:
+Você definiu a função `handleClick` e depois [a passou como prop](/learn/passing-props-to-a-component) para o elemento `<button>`. O `handleClick` é um **manipulador de eventos.** As funções de manipulador de eventos geralmente:
 
 * São definidas *dentro* de seus componentes.
 * Tem nomes que começam com a palavra `handle`, seguida do nome do evento.
@@ -131,7 +131,7 @@ Em ambos os casos, o que você quer é passar uma função:
 
 ### Lendo props em manipuladores de eventos {/*reading-props-in-event-handlers*/}
 
-Como os manipuladores de eventos são declarados dentro de um componente, eles têm acesso às props do componente. No examplo abaixo, temos um botão que, ao ser clicado, exibe um alerta com a prop `message`:
+Como os manipuladores de eventos são declarados dentro de um componente, eles têm acesso às props do componente. No exemplo abaixo, temos um botão que, ao ser clicado, exibe um alerta com a prop `message`:
 
 <Sandpack>
 
@@ -681,7 +681,7 @@ export default function App() {
 
 Primeiro, você precisa adicionar o manipulador de eventos, como por exemplo: `<button onClick={onChangeColor}>`.
 
-No entanto, surge o problema que incremeta contador. Se o seu colega está certo e o `onChangeColor` não deveria incrementar o contador, então o problema é que esse evento se propaga, e algum manipulador acima está realizando essa operação. Para resolver esse problema, você precisa parar a propagação. Mas não se esqueça que você ainda deve chamar o `onChangeColor`.
+No entanto, surge o problema que incrementa contador. Se o seu colega está certo e o `onChangeColor` não deveria incrementar o contador, então o problema é que esse evento se propaga, e algum manipulador acima está realizando essa operação. Para resolver esse problema, você precisa parar a propagação. Mas não se esqueça que você ainda deve chamar o `onChangeColor`.
 
 <Sandpack>
 

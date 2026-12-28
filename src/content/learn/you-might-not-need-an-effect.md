@@ -48,7 +48,7 @@ function Form() {
 }
 ```
 
-Isso é mais complicado que o necessário. É ineficente também: isso faz uma renderização inteira com um valor desatualizado de `fullName`, e depois imediatamente re-renderiza com o valor atualizado. Remova o state e o Effect:
+Isso é mais complicado que o necessário. É ineficiente também: isso faz uma renderização inteira com um valor desatualizado de `fullName`, e depois imediatamente re-renderiza com o valor atualizado. Remova o state e o Effect:
 
 ```js {4-5}
 function Form() {
@@ -64,7 +64,7 @@ function Form() {
 
 ### Fazer cache de cálculos custosos {/*caching-expensive-calculations*/}
 
-Este componente calcula `visibleTodos` pegando os `todos` que recebe via props e os filtrando de acordo com com a prop `filter`. Você pode se sentir tentado a armazenar o resultado em state e atualizá-lo com um Effect:
+Este componente calcula `visibleTodos` pegando os `todos` que recebe via props e os filtrando de acordo com a prop `filter`. Você pode se sentir tentado a armazenar o resultado em state e atualizá-lo com um Effect:
 
 ```js {expectedErrors: {'react-compiler': [7]}} {4-8}
 function TodoList({ todos, filter }) {
@@ -135,7 +135,7 @@ A função envolvida no [`useMemo`](/reference/react/useMemo) executa durante a 
 
 #### Como dizer se um cálculo é custoso? {/*how-to-tell-if-a-calculation-is-expensive*/}
 
-Em geral, a menos que você esteja criando ou pecorrendo em milhares de objetos, provavelmente não é uma operação custosa. Se quiser ter mais confiança, você pode adicionar um console log para medir o tempo gasto em um trecho de código:
+Em geral, a menos que você esteja criando ou percorrendo milhares de objetos, provavelmente não é uma operação custosa. Se quiser ter mais confiança, você pode adicionar um console log para medir o tempo gasto em um trecho de código:
 
 ```js {1,3}
 console.time('filter array');

@@ -214,7 +214,7 @@ function sendMessage(text) {
 
 </Sandpack>
 
-Voce ainda pode declarar algumas constantes para legibilidade:
+Você ainda pode declarar algumas constantes para legibilidade:
 
 ```js
 const isSending = status === 'sending';

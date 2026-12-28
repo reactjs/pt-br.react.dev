@@ -166,7 +166,7 @@ const [requestState, setRequestState] = useState<RequestState>({ status: 'ocioso
 
 ### `useReducer` {/*typing-usereducer*/}
 
-O [hook `useReducer`](/reference/react/useReducer) é um hook mais complexo que recebe uma função _reducer_ e um _state_ inicial. Os tipos para a função _reducer_ são inferidos a partir do _state_ inicial. Você pode opcionalmente informar um tipo como argumendo para a chamada de `useReducer` para informar um tipo para o _state_, mas é frequentemente melhor definir o tipo no _state_ inicial:
+O [hook `useReducer`](/reference/react/useReducer) é um hook mais complexo que recebe uma função _reducer_ e um _state_ inicial. Os tipos para a função _reducer_ são inferidos a partir do _state_ inicial. Você pode opcionalmente informar um tipo como argumento para a chamada de `useReducer` para informar um tipo para o _state_, mas é frequentemente melhor definir o tipo no _state_ inicial:
 
 <Sandpack>
 
