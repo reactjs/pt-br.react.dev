@@ -1245,8 +1245,8 @@ root.render(
 ```json package.json hidden
 {
   "dependencies": {
-    "react": "canary",
-    "react-dom": "canary",
+    "react": "19.3.0-canary-eb8feb71-20260814",
+    "react-dom": "19.3.0-canary-eb8feb71-20260814",
     "react-scripts": "latest"
   },
   "scripts": {
@@ -2442,8 +2442,8 @@ root.render(
 ```json package.json hidden
 {
   "dependencies": {
-    "react": "canary",
-    "react-dom": "canary",
+    "react": "19.3.0-canary-eb8feb71-20260814",
+    "react-dom": "19.3.0-canary-eb8feb71-20260814",
     "react-scripts": "latest"
   },
   "scripts": {
@@ -3670,8 +3670,8 @@ root.render(
 ```json package.json hidden
 {
   "dependencies": {
-    "react": "canary",
-    "react-dom": "canary",
+    "react": "19.3.0-canary-eb8feb71-20260814",
+    "react-dom": "19.3.0-canary-eb8feb71-20260814",
     "react-scripts": "latest"
   },
   "scripts": {
@@ -4879,8 +4879,8 @@ root.render(
 ```json package.json hidden
 {
   "dependencies": {
-    "react": "canary",
-    "react-dom": "canary",
+    "react": "19.3.0-canary-eb8feb71-20260814",
+    "react-dom": "19.3.0-canary-eb8feb71-20260814",
     "react-scripts": "latest"
   },
   "scripts": {
@@ -6195,8 +6195,8 @@ root.render(
 ```json package.json hidden
 {
   "dependencies": {
-    "react": "canary",
-    "react-dom": "canary",
+    "react": "19.3.0-canary-eb8feb71-20260814",
+    "react-dom": "19.3.0-canary-eb8feb71-20260814",
     "react-scripts": "latest"
   },
   "scripts": {
@@ -7493,8 +7493,8 @@ root.render(
 ```json package.json hidden
 {
   "dependencies": {
-    "react": "canary",
-    "react-dom": "canary",
+    "react": "19.3.0-canary-eb8feb71-20260814",
+    "react-dom": "19.3.0-canary-eb8feb71-20260814",
     "react-scripts": "latest"
   },
   "scripts": {
@@ -8814,8 +8814,8 @@ root.render(
 ```json package.json hidden
 {
   "dependencies": {
-    "react": "canary",
-    "react-dom": "canary",
+    "react": "19.3.0-canary-eb8feb71-20260814",
+    "react-dom": "19.3.0-canary-eb8feb71-20260814",
     "react-scripts": "latest"
   },
   "scripts": {
@@ -10155,8 +10155,8 @@ root.render(
 ```json package.json hidden
 {
   "dependencies": {
-    "react": "canary",
-    "react-dom": "canary",
+    "react": "19.3.0-canary-eb8feb71-20260814",
+    "react-dom": "19.3.0-canary-eb8feb71-20260814",
     "react-scripts": "latest"
   },
   "scripts": {
@@ -11441,8 +11441,8 @@ root.render(
 ```json package.json hidden
 {
   "dependencies": {
-    "react": "canary",
-    "react-dom": "canary",
+    "react": "19.3.0-canary-eb8feb71-20260814",
+    "react-dom": "19.3.0-canary-eb8feb71-20260814",
     "react-scripts": "latest"
   },
   "scripts": {
@@ -11458,7 +11458,7 @@ root.render(
 
 Se você tem curiosidade de saber mais sobre como elas funcionam, confira [Como `<ViewTransition>` funciona](/reference/react/ViewTransition#how-does-viewtransition-work) na documentação.
 
-_Para saber mais sobre como construímos as View Transitions, veja: [#31975](https://github.com/facebook/react/pull/31975), [#32105](https://github.com/facebook/react/pull/32105), [#32041](https://github.com/facebook/react/pull/32041), [#32734](https://github.com/facebook/react/pull/32734), [#32797](https://github.com/facebook/react/pull/32797) [#31999](https://github.com/facebook/react/pull/31999), [#32031](https://github.com/facebook/react/pull/32031), [#32050](https://github.com/facebook/react/pull/32050), [#32820](https://github.com/facebook/react/pull/32820), [#32029](https://github.com/facebook/react/pull/32029), [#32028](https://github.com/facebook/react/pull/32028) e [#32038](https://github.com/facebook/react/pull/32038), de [@sebmarkbage](https://twitter.com/sebmarkbage) (obrigado, Seb!)._
+_Para saber mais sobre como construímos as View Transitions, veja: [#31975](https://github.com/react/react/pull/31975), [#32105](https://github.com/react/react/pull/32105), [#32041](https://github.com/react/react/pull/32041), [#32734](https://github.com/react/react/pull/32734), [#32797](https://github.com/react/react/pull/32797) [#31999](https://github.com/react/react/pull/31999), [#32031](https://github.com/react/react/pull/32031), [#32050](https://github.com/react/react/pull/32050), [#32820](https://github.com/react/react/pull/32820), [#32029](https://github.com/react/react/pull/32029), [#32028](https://github.com/react/react/pull/32028) e [#32038](https://github.com/react/react/pull/32038), de [@sebmarkbage](https://twitter.com/sebmarkbage) (obrigado, Seb!)._
 
 ---
 
@@ -12840,8 +12840,8 @@ root.render(
 ```json package.json hidden
 {
   "dependencies": {
-    "react": "canary",
-    "react-dom": "canary",
+    "react": "19.3.0-canary-eb8feb71-20260814",
+    "react-dom": "19.3.0-canary-eb8feb71-20260814",
     "react-scripts": "latest"
   },
   "scripts": {
@@ -14178,8 +14178,8 @@ root.render(
 ```json package.json hidden
 {
   "dependencies": {
-    "react": "canary",
-    "react-dom": "canary",
+    "react": "19.3.0-canary-eb8feb71-20260814",
+    "react-dom": "19.3.0-canary-eb8feb71-20260814",
     "react-scripts": "latest"
   },
   "scripts": {
@@ -14266,7 +14266,7 @@ Infelizmente, ainda é difícil pensar em alguns Hooks em termos de função, e 
 
 Descobrimos que, muitas vezes, a confusão vem de usar um Effect quando não é necessário. O guia [Você talvez não precise de um Effect](/learn/you-might-not-need-an-effect) cobre muitos casos em que Effects não são a solução certa. No entanto, mesmo quando um Effect é a escolha certa para um problema, Effects ainda podem ser mais difíceis de entender do que os ciclos de vida de componentes de classe.
 
-Acreditamos que um dos motivos da confusão é que desenvolvedores pensam em Effects da perspectiva do _componente_ (como um ciclo de vida), em vez do ponto de vista do _Effect_ (o que o Effect faz).
+Acreditamos que um dos motivos da confusão é que desenvolvedores tendem a pensar em Effects da perspectiva do _componente_ (como um ciclo de vida), em vez do ponto de vista do _Effect_ (o que o Effect faz).
 
 Vamos ver um exemplo [da documentação](/learn/lifecycle-of-reactive-effects#thinking-from-the-effects-perspective):
 
@@ -14288,7 +14288,7 @@ Muitos usuários leriam este código como "ao montar, conecte ao roomId. Sempre 
 
 Em vez disso, é melhor pensar da perspectiva do Effect. O Effect não sabe nada sobre os ciclos de vida do componente. Ele só descreve como começar a sincronização e como pará-la. Quando os usuários pensam em Effects dessa forma, os Effects tendem a ser mais fáceis de escrever e mais resilientes a serem iniciados e parados quantas vezes for necessário.
 
-Passamos um tempo pesquisando por que se pensa em Effects da perspectiva do componente, e achamos que um dos motivos é o array de dependências. Como você precisa escrevê-lo, ele fica ali, bem na sua frente, lembrando você do que está "reagindo" e induzindo ao modelo mental de 'faça isto quando estes valores mudarem'.
+Passamos um tempo pesquisando por que se pensa em Effects da perspectiva do componente, e achamos que um dos motivos é o array de dependências. Como você precisa escrevê-lo, ele fica ali, bem na sua frente, lembrando você daquilo a que está "reagindo" e induzindo ao modelo mental de 'faça isto quando estes valores mudarem'.
 
 Quando lançamos os Hooks, sabíamos que poderíamos torná-los mais fáceis de usar com compilação antecipada. Com o React Compiler, agora você consegue evitar escrever `useCallback` e `useMemo` na maioria dos casos. Para Effects, o compilador pode inserir as dependências por você:
 
@@ -14340,7 +14340,7 @@ Gestos trazem novos desafios por alguns motivos:
 - **Gestos não se completam**: quando você solta o dedo, as animações de gesto podem ser executadas até o fim ou voltar ao estado original (como quando você só abre um menu parcialmente), dependendo de até onde você foi.
 - **Gestos invertem o antigo e o novo**: enquanto você está animando, quer que a página de onde a animação parte continue "viva" e interativa. Isso inverte o modelo de View Transition do navegador, em que o estado "antigo" é um snapshot e o estado "novo" é o DOM ao vivo.
 
-Acreditamos ter encontrado uma abordagem que funciona bem e talvez introduza uma nova API para disparar transições de gestos. Por enquanto, estamos focados em lançar o `<ViewTransition>` e vamos voltar aos gestos depois.
+Acreditamos ter encontrado uma abordagem que funciona bem e talvez introduzamos uma nova API para disparar transições de gestos. Por enquanto, estamos focados em lançar o `<ViewTransition>` e vamos voltar aos gestos depois.
 
 ---
 
