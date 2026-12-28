@@ -43,7 +43,7 @@ const ref = useRef(0);
 
 <Illustration src="/images/docs/illustrations/i_ref.png" alt="Uma flecha com os escritos 'current', dentro de um bolso com os escritos 'ref'." />
 
-Você pode acessar o valor atual daquele ref através da propriedade `ref.current`. Esse valor é intencionalmente mutável, o que significa que você pode tanto ler quanto escrever sobre ele. É como um bolso secreto do seu componente o qual o React não rastreia. (É isso que o faz uma "saída de emergência" do fluxo de data de mão-única do React--mais sobre isso abaixo!)
+Você pode acessar o valor atual daquele ref através da propriedade `ref.current`. Esse valor é intencionalmente mutável, o que significa que você pode tanto ler quanto escrever sobre ele. É como um bolso secreto do seu componente o qual o React não rastreia. (É isso que o faz uma "saída de emergência" do fluxo de dados de mão-única do React--mais sobre isso abaixo!)
 
 Aqui, um botão irá incrementar `ref.current` a cada clique:
 

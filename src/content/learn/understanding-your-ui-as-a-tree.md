@@ -293,7 +293,7 @@ As árvores de dependência são úteis para determinar quais módulos são nece
 * As árvores de renderização ajudam a identificar quais são os componentes de nível superior e folha. Os componentes de nível superior afetam o desempenho da renderização de todos os componentes abaixo deles e os componentes folha são frequentemente renderizados novamente. Identificá-los é útil para entender e depurar a performance de renderização.
 * Árvores de dependência representam as dependências de módulos em um aplicativo React.
 * As árvores de dependência são usadas por ferramentas de construção para empacotar o código necessário para enviar um aplicativo.
-* As árvores de dependência são úteis para depurar tamanhos de pacote grandes que diminuem o tempo de pintura e expõem oportunidades para otimizar o código que é empacotado.
+* As árvores de dependência são úteis para depurar tamanhos de pacote grandes que aumentam o tempo de pintura e expõem oportunidades para otimizar o código que é empacotado.
 
 </Recap>
 
