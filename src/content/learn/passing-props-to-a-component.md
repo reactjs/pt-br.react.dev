@@ -4,7 +4,7 @@ title: Passando Props a um Componente
 
 <Intro>
 
-Componentes do React usam *props* para se comunicar um com ou outro. Todo componente pai pode passar alguma informação aos seus filhos por meio das *props*. Props podem te lembrar de atributos HTML, mas você pode passar qualquer valor JavaScript por meio delas, incluindo objetos, arrays, e funções.
+Componentes do React usam *props* para se comunicar um com o outro. Todo componente pai pode passar alguma informação aos seus filhos por meio das *props*. Props podem te lembrar de atributos HTML, mas você pode passar qualquer valor JavaScript por meio delas, incluindo objetos, arrays, e funções.
 
 </Intro>
 
@@ -170,7 +170,7 @@ body { min-height: 120px; }
 
 Props permitem que você pense sobre os componentes pai e filho independentemente. Por exemplo, você pode mudar as props `person` ou `size` dentro de `Profile` sem ter que pensar sobre como `Avatar` as usa. Similarmente, você é livre para mudar como `Avatar` usa essas props, sem checar o `Profile`.
 
-Você pode pensar nas props como "controles" os quais você pode ajustar. Elas desempenham o mesmo papel que os argumentos para funções-de fato, props _são_ o único argumento para o seu componente! Os componente funcionais do React aceitam apenas um argumento, um objeto `props`:
+Você pode pensar nas props como "controles" os quais você pode ajustar. Elas desempenham o mesmo papel que os argumentos para funções-de fato, props _são_ o único argumento para o seu componente! Os componentes funcionais do React aceitam apenas um argumento, um objeto `props`:
 
 ```js
 function Avatar(props) {

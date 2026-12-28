@@ -10,7 +10,7 @@ Seus componentes frequentemente precisarão exibir coisas diferentes dependendo 
 
 <YouWillLearn>
 
-* Como retornar diferentes JSX dependendendo de uma condição
+* Como retornar diferentes JSX dependendo de uma condição
 * Como incluir ou excluir condicionalmente um trecho de JSX
 * Atalhos de sintaxe condicional comuns que você encontrará em bases de código do React
 
@@ -212,7 +212,7 @@ Se você vem de um histórico de programação orientada a objetos, você pode s
 
 </DeepDive>
 
-Agora, vamos supor que você queira envolver o texto do item concluído em outra tag HTML, como `<del>`, para eliminá-lo. Você pode adicionar ainda mais quebras de linha e parênteses para facilitar a aninhamento de mais JSX em cada um dos casos:
+Agora, vamos supor que você queira envolver o texto do item concluído em outra tag HTML, como `<del>`, para eliminá-lo. Você pode adicionar ainda mais quebras de linha e parênteses para facilitar o aninhamento de mais JSX em cada um dos casos:
 
 <Sandpack>
 

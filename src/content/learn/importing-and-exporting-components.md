@@ -136,7 +136,7 @@ Existem duas maneiras principais de exportar valores com JavaScript: exportaçõ
 
 A forma como você exporta seu componente determina como você deve importá-lo. Você receberá um erro se tentar importar uma exportação padrão da mesma forma que faria com uma exportação nomeada! Este gráfico pode ajudá-lo a acompanhar:
 
-| Sintase | Declaração de exportação              | Declaração de importação                |
+| Sintaxe | Declaração de exportação              | Declaração de importação                |
 | ------- | ------------------------------------- | --------------------------------------- |
 | Padrão  | `export default function Button() {}` | `import Button from './Button.js';`     |
 | Nomeada | `export function Button() {}`         | `import { Button } from './Button.js';` |
@@ -255,7 +255,7 @@ Mova o componente `Profile` para seu próprio `Profile.js` e, em seguida, altere
 
 Você pode usar uma exportação padrão ou nomeada para `Profile`, mas certifique-se de usar a sintaxe de importação correspondente tanto em `App.js` e `Gallery.js`! Você pode consultar a tabela abaixo:
 
-| Sintase | Declaração de exportação              | Declaração de importação                |
+| Sintaxe | Declaração de exportação              | Declaração de importação                |
 | ------- | ------------------------------------- | --------------------------------------- |
 | Padrão  | `export default function Button() {}` | `import Button from './Button.js';`     |
 | Nomeada | `export function Button() {}`         | `import { Button } from './Button.js';` |

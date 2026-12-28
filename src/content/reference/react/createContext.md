@@ -167,7 +167,7 @@ Agora o componente `Page` e qualquer componente dentro dele, não importa o quã
 
 ### Importando e exportando contextos de um arquivo {/*importing-and-exporting-context-from-a-file*/}
 
-Frequentemente, componentens em arquivos diferentes irão precisar acessar o mesmo contexto. É por isso que é comum declarar contextos em um arquivo separado. Então você pode usar o [`export` statement](https://developer.mozilla.org/pt-BR/docs/web/javascript/reference/statements/export) para tornar o contexto disponível para outros arquivos:
+Frequentemente, componentes em arquivos diferentes irão precisar acessar o mesmo contexto. É por isso que é comum declarar contextos em um arquivo separado. Então você pode usar o [`export` statement](https://developer.mozilla.org/pt-BR/docs/web/javascript/reference/statements/export) para tornar o contexto disponível para outros arquivos:
 
 ```js {4-5}
 // Contexts.js

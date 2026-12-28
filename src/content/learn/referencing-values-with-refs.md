@@ -271,7 +271,7 @@ Se o seu componente precisa armazenar algum valor, mas isso não afeta a lógica
 
 Seguir esses princípios tornará seus componentes mais previsíveis:
 
-- **Trate refs como uma saída de emergência.** Refs são úteis quando você trabalha com sistemas externos ou APIs de navegador. Se grande parte da lógica da sua aplicação e fluxo de dados dependem de refs, talvez seja necessário repensar suaa abordagem.
+- **Trate refs como uma saída de emergência.** Refs são úteis quando você trabalha com sistemas externos ou APIs de navegador. Se grande parte da lógica da sua aplicação e fluxo de dados dependem de refs, talvez seja necessário repensar sua abordagem.
 - **Não leia nem escreva sobre `ref.current` durante a renderização.** Se alguma informação for necessária durante a renderização, use [state](/learn/state-a-components-memory). Como o React não sabe quando `ref.current` muda, até mesmo a leitura durante a renderização torna o comportamento do seu componente difícil de prever. (A única exceção a isso é código como `if (!ref.current) ref.current = new Thing()`, que define o ref apenas uma vez durante a primeira renderização.)
 
 As limitações do state do React não se aplicam aos refs. Por exemplo, o state age como uma [foto instantânea para cada renderização](/learn/state-as-a-snapshot) e [não atualiza de forma síncrona.](/learn/queueing-a-series-of-state-updates) Mas quando você altera o valor atual de um ref, ele muda imediatamente:
@@ -529,7 +529,7 @@ button { display: block; margin: 10px; }
 
 <Solution>
 
-Uma variável como `timeoutID` é compartilhada entre todos os componentes. É por isso que clicar no segundo botão reinicia o timeout pendente do primeiro botão. Para corrigir isso, você pode armanezar o timeout em um ref. Cada botão terá seu próprio ref, portanto, eles não entrarão em conflito entre si. Observe como clicar em dois botões rapidamente mostrará as duas mensagens.
+Uma variável como `timeoutID` é compartilhada entre todos os componentes. É por isso que clicar no segundo botão reinicia o timeout pendente do primeiro botão. Para corrigir isso, você pode armazenar o timeout em um ref. Cada botão terá seu próprio ref, portanto, eles não entrarão em conflito entre si. Observe como clicar em dois botões rapidamente mostrará as duas mensagens.
 
 <Sandpack>
 
