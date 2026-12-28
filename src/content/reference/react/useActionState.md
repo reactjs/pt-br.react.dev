@@ -257,7 +257,7 @@ button {
 
 </Sandpack>
 
-Cada vez que você clica em "Add Ticket", o React enfileira uma chamada para `addToCartAction`. O React mostra o estado pendente até que todos os ingressos sejam adicionados e então renderiza novamente com o estado final.
+Toda vez que você clica em "Add Ticket", o React enfileira uma chamada para `addToCartAction`. O React mostra o estado pendente até que todos os ingressos sejam adicionados e, em seguida, renderiza novamente com o estado final.
 
 <DeepDive>
 
@@ -811,20 +811,20 @@ export default function Checkout() {
   const abortRef = useRef(null);
   const [count, dispatchAction, isPending] = useActionState(updateCartAction, 0);
 
-  async function addAction() {
+  function addAction() {
     if (abortRef.current) {
       abortRef.current.abort();
     }
     abortRef.current = new AbortController();
-    await dispatchAction({ type: 'ADD', signal: abortRef.current.signal });
+    dispatchAction({ type: 'ADD', signal: abortRef.current.signal });
   }
 
-  async function removeAction() {
+  function removeAction() {
     if (abortRef.current) {
       abortRef.current.abort();
     }
     abortRef.current = new AbortController();
-    await dispatchAction({ type: 'REMOVE', signal: abortRef.current.signal });
+    dispatchAction({ type: 'REMOVE', signal: abortRef.current.signal });
   }
 
   return (
@@ -1184,13 +1184,70 @@ hr {
 
 Neste exemplo, quando o usuário clica nas setas do seletor de quantidade, o botão envia o formulário e `useActionState` chama `updateCartAction` com os dados do formulário. O exemplo usa `useOptimistic` para mostrar a nova quantidade imediatamente enquanto o servidor confirma a atualização.
 
+#### Exibindo erros de validação e preservando os valores do formulário {/*displaying-validation-errors-and-preserving-form-values*/}
+
+Retorne os erros de validação e os valores enviados a partir da Action para exibir um erro sem limpar os campos afetados. Tente enviar um nome com menos de três caracteres:
+
+<Sandpack>
+
+```js src/App.js active
+import { useActionState } from 'react';
+import { updateName } from './api.js';
+
+const initialState = {
+  error: null,
+  submitted: null,
+};
+
+export default function UpdateName() {
+  const [state, submitAction, isPending] = useActionState(
+    updateName,
+    initialState
+  );
+
+  return (
+    <form action={submitAction}>
+      <label>
+        Name:{' '}
+        <input
+          name="name"
+          defaultValue={state.submitted?.get('name') ?? ''}
+          disabled={isPending}
+        />
+      </label>
+      <button type="submit" disabled={isPending}>Save</button>
+      {state.error && <p>{state.error}</p>}
+    </form>
+  );
+}
+```
+
+```js src/api.js
+export async function updateName(previousState, formData) {
+  await new Promise(resolve => setTimeout(resolve, 1000));
+  const name = formData.get('name');
+  if (typeof name !== 'string' || name.trim().length < 3) {
+    return {
+      error: 'Name must be at least three characters long',
+      submitted: formData,
+    };
+  }
+  return {
+    error: null,
+    submitted: null,
+  };
+}
+```
+
+</Sandpack>
+
+Quando a validação falha, `updateName` retorna um erro e o `FormData` enviado. O componente usa o nome enviado como o novo `defaultValue` do input, então o reset automático de formulário do React o preserva. Quando a validação é bem-sucedida, `submitted` é `null`, então o reset automático limpa o campo.
+
 <RSC>
 
-Quando usado com uma [Função de Servidor](/reference/rsc/server-functions), `useActionState` permite que a resposta do servidor seja exibida antes que a hidratação (quando o React se conecta ao HTML renderizado no servidor) termine. Você também pode usar o parâmetro opcional `permalink` para aprimoramento progressivo (permitindo que o formulário funcione antes de o JavaScript carregar) em páginas com conteúdo dinâmico. Normalmente, o seu framework cuida disso para você.
+O exemplo acima executa `updateName` no navegador. Para exibir o erro e preservar o nome enviado antes de o JavaScript carregar, transforme `updateName` em uma [Server Function](/reference/rsc/server-functions). Continue passando `submitAction` para a prop `action` do formulário. Assim, o React consegue exibir o valor retornado pela Server Function antes de a hidratação terminar. Veja [preservando os valores do formulário antes de o JavaScript carregar](/reference/react-dom/components/form#preserving-form-values-before-javascript-loads) para a configuração. Em páginas com conteúdo dinâmico, você também pode usar o parâmetro opcional [`permalink`](#parameters) para aprimoramento progressivo.
 
 </RSC>
-
-Veja a documentação de [`<form>`](/reference/react-dom/components/form#handle-form-submission-with-a-server-function) para mais informações sobre o uso de Ações com formulários.
 
 ---
 
@@ -1216,7 +1273,7 @@ function Checkout() {
       const result = await addToCart(prevState.count, quantity);
       if (result.error) {
         // Retorne o erro da API como state
-        return {...prevState, error: `Could not add quanitiy ${quantity}: ${result.error}`};
+        return {...prevState, error: `Could not add quantity ${quantity}: ${result.error}`};
       }
 
       if (!isPending) {
