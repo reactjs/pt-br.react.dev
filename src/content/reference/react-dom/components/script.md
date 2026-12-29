@@ -46,7 +46,7 @@ Outras props suportadas:
 * `integrity`: uma string. Uma hash criptográfica do script, para [verificar sua autenticidade](https://developer.mozilla.org/en-US/docs/Web/Security/Subresource_Integrity).
 * `noModule`: um boolean. Desativa o script em navegadores que suportam módulos ES — permitindo um script de fallback para navegadores que não os suportam.
 * `nonce`: uma string. Uma [nonce criptográfica para permitir o recurso](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/nonce) ao usar uma Política de Segurança de Conteúdo estrita.
-* `referrer`: uma string. Diz [qual cabeçalho Referer enviar](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/script#referrerpolicy) ao buscar o script e quaisquer recursos que o script buscar por sua vez.
+* `referrerPolicy`: uma string. Especifica a [política de referrer](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/script#referrerpolicy) para buscar o script e quaisquer módulos que ele importe.
 * `type`: uma string. Diz se o script é um [script clássico, módulo ES ou mapa de importação](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/script/type).
 
 Props que desativam o [tratamento especial de scripts](#special-rendering-behavior) do React:
@@ -109,6 +109,8 @@ export default function Page() {
 
 <Note>
 Quando você deseja usar um script, pode ser benéfico chamar a função [preinit](/reference/react-dom/preinit). Chamar essa função pode permitir que o navegador comece a buscar o script antes do que se você apenas renderizasse um componente  `<script>`, por exemplo, enviando uma [resposta de Dicas Antecipadas HTTP](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/103).
+
+Se você precisar definir uma `referrerPolicy`, não use `preinit` para esse script. Uma chamada anterior a `preinit` para a mesma URL pode começar a buscar o script sem a política definida em `<script>`.
 </Note>
 
 ### Renderizando um script embutido {/*rendering-an-inline-script*/}
